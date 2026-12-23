@@ -1,0 +1,5 @@
+html,body{margin:0;height:100%;overflow:hidden;background:#07030a;overscroll-behavior:none}canvas{display:block;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}p{color:#e8b6d0;font:16px Georgia,serif;text-align:center;padding:40vh 24px}
+@font-face{font-family:Markazi;src:url(../assets/markazi.woff2) format('woff2');font-display:block}
+#note{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 7%);margin:0;padding:.4em 16px;pointer-events:none;font:400 clamp(24px,7.2vw,42px)/1.8 Markazi,serif;color:#fff0f7;text-shadow:0 0 6px #ff9ccc,0 0 18px #ff3f9a,0 0 42px #9b4dff,0 2px 14px #000;background:radial-gradient(closest-side,#07030ac0,#07030a00);opacity:0;filter:blur(10px);transform:translateY(14px);transition:opacity 4s,filter 4s,transform 4s}
+#note.show{opacity:1;filter:none;transform:none;animation:glow 6s 4s ease-in-out infinite}
+@keyframes glow{50%{text-shadow:0 0 9px #ffc0de,0 0 28px #ff4fa8,0 0 60px #9b4dff}}
