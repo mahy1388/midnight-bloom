@@ -3,3 +3,6 @@ html,body{margin:0;height:100%;overflow:hidden;background:#07030a;overscroll-beh
 #note{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 7%);margin:0;padding:.4em 16px;pointer-events:none;font:400 clamp(24px,7.2vw,42px)/1.8 Markazi,serif;color:#fff0f7;text-shadow:0 0 6px #ff9ccc,0 0 18px #ff3f9a,0 0 42px #9b4dff,0 2px 14px #000;background:radial-gradient(closest-side,#07030ac0,#07030a00);opacity:0;filter:blur(10px);transform:translateY(14px);transition:opacity 4s,filter 4s,transform 4s}
 #note.show{opacity:1;filter:none;transform:none;animation:glow 6s 4s ease-in-out infinite}
 @keyframes glow{50%{text-shadow:0 0 9px #ffc0de,0 0 28px #ff4fa8,0 0 60px #9b4dff}}
+nav{position:fixed;top:calc(env(safe-area-inset-top,0px) + 12px);right:12px;display:flex;gap:8px}
+button{width:40px;height:40px;border-radius:50%;border:1px solid #ffffff30;background:#0b102080;color:#dfe6ff;font-size:19px;cursor:pointer;opacity:.6}
+button[aria-pressed=true],button:focus-visible{opacity:1;border-color:#fff}
